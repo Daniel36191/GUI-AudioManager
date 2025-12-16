@@ -22,6 +22,6 @@ pkgs.mkShell {
 
   shellHook = ''
     echo "PipeWire Audio Controller Environment Ready"
-    echo "Run: python pipewire_controller.py"
+    python pipewire_controller.py
   '';
 }
