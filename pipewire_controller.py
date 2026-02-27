@@ -14,8 +14,8 @@ class PipeWireController:
     def __init__(self):
         self.sinks = {}
         self.sources = {}
-        self.target_sinks = ["Main-Output"]  # Your sink
-        self.target_sources = ["Spotify-Volume", "Mic-Output", "Discord-Volume"]  # Your sources
+        self.target_sinks = []  # Your sink
+        self.target_sources = ["General-Volume", "Spotify-Volume", "Mic-Output", "Discord-Volume"]  # Your sources
         self.load_devices()
     
     def run_wpctl_command(self, command: List[str]) -> str:
